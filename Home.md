@@ -1,0 +1,1 @@
+Are you looking for the [stagemonitor wiki](https://github.com/stagemonitor/stagemonitor/wiki)?
